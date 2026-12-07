@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://www.protez.jp/en/support/
+    about: Do not open an issue for a security problem. Use our contact form and choose "Other".
+  - name: セキュリティ上の問題
+    url: https://www.protez.jp/support/
+    about: セキュリティ上の問題は Issues に投稿せず、お問合せフォームのご用件で「その他」を選んでお知らせください。
+  - name: Questions / ご質問
+    url: https://github.com/ProtezInc/protez-security-quiz-feedback/discussions
+    about: Ask a question in Discussions. / ご質問は Discussions でお寄せください。

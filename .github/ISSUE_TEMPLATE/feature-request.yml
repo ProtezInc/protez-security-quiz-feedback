@@ -1,0 +1,40 @@
+name: Feature request / 機能のご要望
+description: Ask for something new in Protez Security Quiz. / Protez セキュリティクイズへの機能のご要望をお送りください。
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        What you write here is public. Do not write personal information, passwords or keys, and do not attach screenshots that show them. If you find a security problem, do not use this form: use our [contact form](https://www.protez.jp/en/support/) and choose "Other".
+
+        ここに書いた内容は公開されます。個人情報、パスワード、鍵は書かないでください。それらが写ったスクリーンショットも添付しないでください。セキュリティ上の問題はこのフォームではなく[お問合せフォーム](https://www.protez.jp/support/)のご用件で「その他」を選んでお知らせください。
+  - type: textarea
+    id: what
+    attributes:
+      label: What you want to do / やりたいこと
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why, and in what situation / その理由や場面
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / プラットフォーム
+      options:
+        - All / すべて
+        - iPhone (iOS)
+        - iPad (iPadOS)
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you send / 送信する前に
+      options:
+        - label: This request holds no personal information, passwords, keys or other secrets, and it is not a security problem. / 個人情報、パスワード、鍵などの秘密は書いていません。セキュリティ上の問題の報告でもありません。
+          required: true

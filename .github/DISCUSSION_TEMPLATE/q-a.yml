@@ -1,0 +1,13 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        What you write here is public. Do not write personal information, passwords or keys, and do not attach screenshots that show them. If you find a security problem, do not post it here: use our [contact form](https://www.protez.jp/en/support/) and choose "Other".
+
+        ここに書いた内容は公開されます。個人情報、パスワード、鍵は書かないでください。それらが写ったスクリーンショットも添付しないでください。セキュリティ上の問題はここに投稿せず、[お問合せフォーム](https://www.protez.jp/support/)のご用件で「その他」を選んでお知らせください。
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question / ご質問
+    validations:
+      required: true

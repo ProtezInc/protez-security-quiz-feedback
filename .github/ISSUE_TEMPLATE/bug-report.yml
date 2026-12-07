@@ -1,0 +1,71 @@
+name: Bug report / 不具合の報告
+description: Report something in Protez Security Quiz that does not work as it should. / Protez セキュリティクイズの不具合を報告します。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        What you write here is public. Do not write personal information, passwords or keys, and do not attach screenshots that show them. If you find a security problem, do not use this form: use our [contact form](https://www.protez.jp/en/support/) and choose "Other".
+
+        ここに書いた内容は公開されます。個人情報、パスワード、鍵は書かないでください。それらが写ったスクリーンショットも添付しないでください。セキュリティ上の問題はこのフォームではなく[お問合せフォーム](https://www.protez.jp/support/)のご用件で「その他」を選んでお知らせください。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / プラットフォーム
+      options:
+        - iPhone (iOS)
+        - iPad (iPadOS)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / バージョン
+      description: |
+        The "Version" line at the bottom of the app's Settings. Copy it as shown, for example "1.0.0 (1)".
+
+        アプリの設定画面の下にある「バージョン」の行です。表示のとおりにご記入ください（例「1.0.0 (1)」）。
+      placeholder: "1.0.0 (1)"
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version / OS のバージョン
+      placeholder: "iOS 26.1"
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened / 起きたこと
+      description: |
+        Write any error message exactly as shown.
+
+        エラーメッセージは表示のとおりにご記入ください。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen / 起きるまでの手順
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected / 本来どうなるはずだったか
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you send / 送信する前に
+      options:
+        - label: This report holds no personal information, passwords, keys or other secrets, and it is not a security problem. / 個人情報、パスワード、鍵などの秘密は書いていません。セキュリティ上の問題の報告でもありません。
+          required: true
