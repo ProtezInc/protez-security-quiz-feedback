@@ -13,9 +13,9 @@ Everything posted here is public. Do not post personal information, passwords, k
 
 These do not belong here:
 
-- A security problem: send it through our [contact form](https://www.protez.jp/en/support/) and choose "Other" as the kind of message. See [SECURITY.md](SECURITY.md).
-- A request about your personal information: on the same [contact page](https://www.protez.jp/en/support/), choose "Request about personal information" and follow the steps shown.
-- Anything else you do not want to make public: send it through the [contact form](https://www.protez.jp/en/support/).
+- A security problem: send it through our [contact form](https://www.protez.jp/en/contact/) and choose "Other" as the kind of message. See [SECURITY.md](SECURITY.md).
+- A request about your personal information: on the same [contact page](https://www.protez.jp/en/contact/), choose "Request about personal information" and follow the steps shown.
+- Anything else you do not want to make public: send it through the [contact form](https://www.protez.jp/en/contact/).
 
 This repository holds no code.
 
@@ -38,9 +38,9 @@ We read every post and reply as time allows. A reply is not guaranteed.
 
 次のものはここに投稿しないでください。
 
-- セキュリティ上の問題は[お問合せフォーム](https://www.protez.jp/support/)のご用件で「その他」を選んでお知らせください。詳しくは [SECURITY.md](SECURITY.md) をご覧ください。
-- ご自身の個人情報に関するご請求は、[お問合せページ](https://www.protez.jp/support/)で「個人情報に関するご請求」を選び、案内に沿ってお送りください。
-- そのほか公開したくない内容は[お問合せフォーム](https://www.protez.jp/support/)からお送りください。
+- セキュリティ上の問題は[お問合せフォーム](https://www.protez.jp/contact/)のご用件で「その他」を選んでお知らせください。詳しくは [SECURITY.md](SECURITY.md) をご覧ください。
+- ご自身の個人情報に関するご請求は、[お問合せページ](https://www.protez.jp/contact/)で「個人情報に関するご請求」を選び、案内に沿ってお送りください。
+- そのほか公開したくない内容は[お問合せフォーム](https://www.protez.jp/contact/)からお送りください。
 
 このリポジトリにコードはありません。
 
